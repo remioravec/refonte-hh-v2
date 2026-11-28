@@ -18,6 +18,41 @@
   sont volontaires : la donnee n'existe pas encore cote Hello Harel.
   NE PAS les remplacer par une valeur plausible.
 -->
+<style>
+/* Styles portes aux seules classes hh-* : aucun effet sur le reste de la page.
+   Couleur reprise du gabarit de mail Hello Harel (#00B1F5). */
+.hh-faq,.hh-profils-wrap{--hh-bleu:#00B1F5;--hh-encre:#0f172a;--hh-gris:#475569;--hh-trait:#e2e8f0;--hh-fond:#f8fafc}
+.hh-faq{margin:2.5rem 0}
+.hh-faq h2,.hh-profils-wrap h2{color:var(--hh-encre);line-height:1.25}
+.hh-faq-chapeau,.hh-chapeau{color:var(--hh-gris);line-height:1.65;max-width:68ch}
+.hh-chapeau{font-size:1.0625rem}
+.hh-faq-item{border:1px solid var(--hh-trait);border-radius:12px;margin:.5rem 0;background:#fff}
+.hh-faq-item>summary{cursor:pointer;padding:1rem 1.125rem;font-weight:650;color:var(--hh-encre);line-height:1.45;list-style:none;display:flex;gap:.75rem;align-items:flex-start}
+.hh-faq-item>summary::-webkit-details-marker{display:none}
+.hh-faq-item>summary::before{content:"+";color:var(--hh-bleu);font-weight:800;flex:0 0 auto;width:1ch}
+.hh-faq-item[open]>summary::before{content:"\2212"}
+.hh-faq-item>summary:focus-visible{outline:2px solid var(--hh-bleu);outline-offset:2px;border-radius:12px}
+.hh-faq-reponse{padding:0 1.125rem 1.125rem;color:var(--hh-gris);line-height:1.7}
+.hh-faq-reponse ol,.hh-faq-reponse ul{padding-left:1.25rem}
+.hh-faq-reponse li{margin:.35rem 0}
+.hh-faq-reponse table{width:100%;border-collapse:collapse;margin:.75rem 0;font-size:.9375rem}
+.hh-faq-reponse caption{text-align:left;color:var(--hh-gris);font-size:.8125rem;padding-bottom:.5rem}
+.hh-faq-reponse th,.hh-faq-reponse td{text-align:left;padding:.5rem .5rem;border-bottom:1px solid var(--hh-trait);vertical-align:top}
+.hh-faq-reponse thead th{color:var(--hh-encre);font-size:.8125rem;text-transform:uppercase;letter-spacing:.06em}
+.hh-faq-suite{margin-top:1.25rem;color:var(--hh-gris)}
+.hh-faq a,.hh-profils-wrap a{color:#0369a1}
+.hh-profils-wrap h3{color:var(--hh-encre);margin-top:1.75rem;line-height:1.3}
+.hh-profils-wrap p,.hh-profils-wrap li{color:var(--hh-gris);line-height:1.7}
+.hh-profils-wrap ul{padding-left:1.25rem}
+.hh-profils-wrap li{margin:.35rem 0}
+@media (prefers-color-scheme:dark){
+  .hh-faq-item{background:#111827;border-color:#1f2937}
+  .hh-faq-item>summary,.hh-faq h2,.hh-profils-wrap h2,.hh-profils-wrap h3,.hh-faq-reponse thead th{color:#e5e7eb}
+  .hh-faq-reponse,.hh-faq-chapeau,.hh-chapeau,.hh-faq-suite,.hh-profils-wrap p,.hh-profils-wrap li,.hh-faq-reponse caption{color:#9ca3af}
+  .hh-faq-reponse th,.hh-faq-reponse td{border-color:#1f2937}
+}
+</style>
+
 <section class="hh-faq" id="choisir-son-erp-agroalimentaire" aria-labelledby="hh-faq-titre">
   <h2 id="hh-faq-titre">Choisir son ERP agroalimentaire : les questions qu'on nous pose</h2>
 
