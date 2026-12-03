@@ -1,0 +1,2745 @@
+{
+ "pages": {
+  "agroalimentaire": {
+   "chemin": "agroalimentaire",
+   "niveau": 1,
+   "role": "mere",
+   "requete": "erp agroalimentaire",
+   "etat": "existe",
+   "parent": null
+  },
+  "fonctionnalites": {
+   "chemin": "fonctionnalites",
+   "niveau": 1,
+   "role": "mere",
+   "requete": "fonctionnalites erp agroalimentaire",
+   "etat": "existe",
+   "parent": null
+  },
+  "agroalimentaire/guide": {
+   "chemin": "agroalimentaire/guide",
+   "niveau": 2,
+   "role": "guide",
+   "requete": "choisir un erp agroalimentaire",
+   "etat": "roadmap bloquee",
+   "parent": "agroalimentaire"
+  },
+  "fonctionnalites/guide": {
+   "chemin": "fonctionnalites/guide",
+   "niveau": 2,
+   "role": "guide",
+   "requete": "choisir les fonctionnalites d'un erp agroalimentaire",
+   "etat": "roadmap bloquee",
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/cout-de-revient": {
+   "chemin": "fonctionnalites/cout-de-revient",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "logiciel calcul prix de revient",
+   "etat": "A CREER",
+   "impressions": 1015,
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/fabrication": {
+   "chemin": "fonctionnalites/fabrication",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "logiciel gestion de production agroalimentaire",
+   "etat": "existe",
+   "impressions": 349,
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/conditionnement-pesage": {
+   "chemin": "fonctionnalites/conditionnement-pesage",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "logiciel de conditionnement",
+   "etat": "A CREER",
+   "impressions": 118,
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/planification-production-erp": {
+   "chemin": "fonctionnalites/planification-production-erp",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "logiciel planification fabrication alimentaire",
+   "etat": "existe",
+   "impressions": 117,
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/tracabilite-alimentaire": {
+   "chemin": "fonctionnalites/tracabilite-alimentaire",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "logiciel tracabilite alimentaire",
+   "etat": "existe",
+   "impressions": 104,
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/gestion-recettes-multi-sites": {
+   "chemin": "fonctionnalites/gestion-recettes-multi-sites",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "erp gestion recettes multi-sites",
+   "etat": "A CREER",
+   "impressions": 62,
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/qualite": {
+   "chemin": "fonctionnalites/qualite",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "logiciel qualite agroalimentaire",
+   "etat": "A CREER",
+   "impressions": 9,
+   "parent": "fonctionnalites"
+  },
+  "fonctionnalites/gestion-rendement-matiere-logiciel": {
+   "chemin": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "niveau": 2,
+   "role": "fonction",
+   "requete": "logiciel calcul rendement",
+   "etat": "existe",
+   "impressions": 6,
+   "parent": "fonctionnalites"
+  },
+  "agroalimentaire/viande": {
+   "chemin": "agroalimentaire/viande",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp viande",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/viande/decoupe-piecage": {
+   "chemin": "agroalimentaire/viande/decoupe-piecage",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel gestion de la decoupe",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/viande",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/viande/rendement-carcasse": {
+   "chemin": "agroalimentaire/viande/rendement-carcasse",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel rendement carcasse",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/viande",
+   "fonction": "fonctionnalites/gestion-rendement-matiere-logiciel"
+  },
+  "agroalimentaire/viande/tracabilite-carcasse": {
+   "chemin": "agroalimentaire/viande/tracabilite-carcasse",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel tracabilite carcasse",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/viande",
+   "fonction": "fonctionnalites/tracabilite-alimentaire"
+  },
+  "agroalimentaire/industrie-laitiere": {
+   "chemin": "agroalimentaire/industrie-laitiere",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp industrie laitiere",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/industrie-laitiere/collecte-litrage": {
+   "chemin": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel collecte de lait",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/industrie-laitiere",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/industrie-laitiere/rendement-fromager": {
+   "chemin": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel rendement fromager",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/industrie-laitiere",
+   "fonction": "fonctionnalites/gestion-rendement-matiere-logiciel"
+  },
+  "agroalimentaire/fromager": {
+   "chemin": "agroalimentaire/fromager",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp fromager",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/fromager/affinage": {
+   "chemin": "agroalimentaire/fromager/affinage",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel gestion de l'affinage",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/fromager",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/fromager/cahier-des-charges-aop": {
+   "chemin": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel cahier des charges aop",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/fromager",
+   "fonction": "fonctionnalites/qualite"
+  },
+  "agroalimentaire/boulanger": {
+   "chemin": "agroalimentaire/boulanger",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp boulanger",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/boulanger/freinte-perte-four": {
+   "chemin": "agroalimentaire/boulanger/freinte-perte-four",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel calcul de freinte",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/boulanger",
+   "fonction": "fonctionnalites/gestion-rendement-matiere-logiciel"
+  },
+  "agroalimentaire/boulanger/prix-de-revient-piece": {
+   "chemin": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel prix de revient a la piece",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/boulanger",
+   "fonction": "fonctionnalites/cout-de-revient"
+  },
+  "agroalimentaire/boulanger/fournee-invendus": {
+   "chemin": "agroalimentaire/boulanger/fournee-invendus",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel gestion des fournees",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/boulanger",
+   "fonction": "fonctionnalites/planification-production-erp"
+  },
+  "agroalimentaire/patissier": {
+   "chemin": "agroalimentaire/patissier",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp patissier",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/patissier/fiches-techniques": {
+   "chemin": "agroalimentaire/patissier/fiches-techniques",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel fiches techniques patisserie",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/patissier",
+   "fonction": "fonctionnalites/gestion-recettes-multi-sites"
+  },
+  "agroalimentaire/chocolatier": {
+   "chemin": "agroalimentaire/chocolatier",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp chocolatier",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/chocolatier/temperage-enrobage": {
+   "chemin": "agroalimentaire/chocolatier/temperage-enrobage",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel gestion du temperage",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/chocolatier",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/chocolatier/tracabilite-feves": {
+   "chemin": "agroalimentaire/chocolatier/tracabilite-feves",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel tracabilite des feves de cacao",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/chocolatier",
+   "fonction": "fonctionnalites/tracabilite-alimentaire"
+  },
+  "agroalimentaire/glacier": {
+   "chemin": "agroalimentaire/glacier",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp glacier",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/glacier/mix-pasteurisation": {
+   "chemin": "agroalimentaire/glacier/mix-pasteurisation",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel gestion du mix glacier",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/glacier",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/glacier/foisonnement": {
+   "chemin": "agroalimentaire/glacier/foisonnement",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel calcul du foisonnement",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/glacier",
+   "fonction": "fonctionnalites/gestion-rendement-matiere-logiciel"
+  },
+  "agroalimentaire/torrefacteur": {
+   "chemin": "agroalimentaire/torrefacteur",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp torrefacteur",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/torrefacteur/profils-torrefaction": {
+   "chemin": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel profils de torrefaction",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/torrefacteur",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/torrefacteur/perte-torrefaction": {
+   "chemin": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel perte a la torrefaction",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/torrefacteur",
+   "fonction": "fonctionnalites/gestion-rendement-matiere-logiciel"
+  },
+  "agroalimentaire/conserverie": {
+   "chemin": "agroalimentaire/conserverie",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp conserverie",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/conserverie/baremes-sterilisation": {
+   "chemin": "agroalimentaire/conserverie/baremes-sterilisation",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel baremes de sterilisation",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/conserverie",
+   "fonction": "fonctionnalites/qualite"
+  },
+  "agroalimentaire/conserverie/tracabilite-autoclave": {
+   "chemin": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel tracabilite par autoclave",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/conserverie",
+   "fonction": "fonctionnalites/tracabilite-alimentaire"
+  },
+  "agroalimentaire/plats-cuisines-industriels": {
+   "chemin": "agroalimentaire/plats-cuisines-industriels",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp plats cuisines industriels",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/plats-cuisines-industriels/formulation": {
+   "chemin": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel formulation agroalimentaire",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/plats-cuisines-industriels",
+   "fonction": "fonctionnalites/gestion-recettes-multi-sites"
+  },
+  "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc": {
+   "chemin": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel gestion de la liaison froide",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/plats-cuisines-industriels",
+   "fonction": "fonctionnalites/qualite"
+  },
+  "agroalimentaire/produits-de-la-mer": {
+   "chemin": "agroalimentaire/produits-de-la-mer",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp produits de la mer",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/produits-de-la-mer/rendement-filet": {
+   "chemin": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel rendement de filetage",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/produits-de-la-mer",
+   "fonction": "fonctionnalites/gestion-rendement-matiere-logiciel"
+  },
+  "agroalimentaire/produits-de-la-mer/tracabilite-navire": {
+   "chemin": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel tracabilite navire et zone fao",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/produits-de-la-mer",
+   "fonction": "fonctionnalites/tracabilite-alimentaire"
+  },
+  "agroalimentaire/poissonnier": {
+   "chemin": "agroalimentaire/poissonnier",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp poissonnier",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/poissonnier/achat-maree": {
+   "chemin": "agroalimentaire/poissonnier/achat-maree",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel achat a la maree",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/poissonnier",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/fruits-et-legumes": {
+   "chemin": "agroalimentaire/fruits-et-legumes",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp fruits et legumes",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/fruits-et-legumes/agreage-calibrage": {
+   "chemin": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel agreage et calibrage",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/fruits-et-legumes",
+   "fonction": "fonctionnalites/qualite"
+  },
+  "agroalimentaire/fruits-et-legumes/quatrieme-gamme": {
+   "chemin": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel 4eme gamme",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/fruits-et-legumes",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/maraicher": {
+   "chemin": "agroalimentaire/maraicher",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp maraicher",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/maraicher/tracabilite-parcelle": {
+   "chemin": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel tracabilite parcellaire",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/maraicher",
+   "fonction": "fonctionnalites/tracabilite-alimentaire"
+  },
+  "agroalimentaire/brasseur": {
+   "chemin": "agroalimentaire/brasseur",
+   "niveau": 2,
+   "role": "metier",
+   "requete": "erp brasseur",
+   "etat": "existe",
+   "parent": "agroalimentaire"
+  },
+  "agroalimentaire/brasseur/brassage-cuverie": {
+   "chemin": "agroalimentaire/brasseur/brassage-cuverie",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel gestion de cuverie",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/brasseur",
+   "fonction": "fonctionnalites/fabrication"
+  },
+  "agroalimentaire/brasseur/drm-accises": {
+   "chemin": "agroalimentaire/brasseur/drm-accises",
+   "niveau": 3,
+   "role": "sous-fonction metier",
+   "requete": "logiciel drm et droits d'accises",
+   "etat": "A CREER",
+   "parent": "agroalimentaire/brasseur",
+   "fonction": "fonctionnalites/qualite"
+  }
+ },
+ "liens": [
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire/viande",
+   "ancre": "erp viande",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "gestion de production",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire/guide",
+   "ancre": "choisir un ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "logiciel rendement carcasse",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "logiciel tracabilite carcasse",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "logiciel collecte de lait",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "logiciel gestion de l'affinage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/decoupe-piecage",
+   "cible": "agroalimentaire/chocolatier/temperage-enrobage",
+   "ancre": "logiciel gestion du temperage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire/viande",
+   "ancre": "viande",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "ancre": "rendement matière",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire",
+   "ancre": "logiciel agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire/guide",
+   "ancre": "guide de choix d'un ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "logiciel gestion de la decoupe",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "tracabilite carcasse",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "logiciel rendement fromager",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "logiciel calcul de freinte",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/rendement-carcasse",
+   "cible": "agroalimentaire/glacier/foisonnement",
+   "ancre": "logiciel calcul du foisonnement",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire/viande",
+   "ancre": "gestion de viande",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "fonctionnalites/tracabilite-alimentaire",
+   "ancre": "traçabilité alimentaire",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire",
+   "ancre": "ERP pour l'agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire/guide",
+   "ancre": "comment choisir son ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "gestion de la decoupe",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "rendement carcasse",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire/chocolatier/tracabilite-feves",
+   "ancre": "logiciel tracabilite des feves de cacao",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "ancre": "logiciel tracabilite par autoclave",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande/tracabilite-carcasse",
+   "cible": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "ancre": "logiciel tracabilite navire et zone fao",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "agroalimentaire/industrie-laitiere",
+   "ancre": "erp industrie laitiere",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "gestion de production agroalimentaire",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "agroalimentaire",
+   "ancre": "notre ERP agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "agroalimentaire/guide",
+   "ancre": "criteres de choix d'un ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "rendement fromager",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "gestion de gestion de la decoupe",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "gestion de l'affinage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "cible": "agroalimentaire/chocolatier/temperage-enrobage",
+   "ancre": "gestion du temperage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "agroalimentaire/industrie-laitiere",
+   "ancre": "industrie laitiere",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "ancre": "calcul du rendement",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "agroalimentaire",
+   "ancre": "solution ERP agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "agroalimentaire/guide",
+   "ancre": "bien choisir son ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "collecte de lait",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "gestion de rendement carcasse",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "calcul de freinte",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "cible": "agroalimentaire/glacier/foisonnement",
+   "ancre": "calcul du foisonnement",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "agroalimentaire/fromager",
+   "ancre": "erp fromager",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "logiciel de fabrication",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "agroalimentaire",
+   "ancre": "ERP metier agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "agroalimentaire/guide",
+   "ancre": "guide d'achat ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "ancre": "logiciel cahier des charges aop",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "logiciel gestion de la decoupe agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "gestion de collecte de lait",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/affinage",
+   "cible": "agroalimentaire/chocolatier/temperage-enrobage",
+   "ancre": "gestion de gestion du temperage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "agroalimentaire/fromager",
+   "ancre": "fromager",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "fonctionnalites/qualite",
+   "ancre": "qualité agroalimentaire",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "agroalimentaire",
+   "ancre": "logiciel ERP agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "agroalimentaire/guide",
+   "ancre": "methode de choix d'un ERP agro",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "gestion de gestion de l'affinage",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "agroalimentaire/conserverie/baremes-sterilisation",
+   "ancre": "logiciel baremes de sterilisation",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "ancre": "logiciel gestion de la liaison froide",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "cible": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "ancre": "logiciel agreage et calibrage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire/boulanger",
+   "ancre": "erp boulanger",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "ancre": "suivi du rendement matière",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire",
+   "ancre": "ERP dedie a l'agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire/guide",
+   "ancre": "choisir son logiciel agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "ancre": "logiciel prix de revient a la piece",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire/boulanger/fournee-invendus",
+   "ancre": "logiciel gestion des fournees",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "logiciel rendement carcasse agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "gestion de rendement fromager",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/freinte-perte-four",
+   "cible": "agroalimentaire/glacier/foisonnement",
+   "ancre": "gestion de calcul du foisonnement",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "cible": "agroalimentaire/boulanger",
+   "ancre": "boulanger",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "cible": "fonctionnalites/cout-de-revient",
+   "ancre": "calcul du prix de revient",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "cible": "agroalimentaire",
+   "ancre": "plateforme ERP agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "cible": "agroalimentaire/guide",
+   "ancre": "selectionner un ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "gestion de calcul de freinte",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "cible": "agroalimentaire/boulanger/fournee-invendus",
+   "ancre": "gestion des fournees",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/fournee-invendus",
+   "cible": "agroalimentaire/boulanger",
+   "ancre": "gestion de boulanger",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/fournee-invendus",
+   "cible": "fonctionnalites/planification-production-erp",
+   "ancre": "planification de production",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/fournee-invendus",
+   "cible": "agroalimentaire",
+   "ancre": "ERP des industries alimentaires",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/boulanger/fournee-invendus",
+   "cible": "agroalimentaire/guide",
+   "ancre": "cahier des charges ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/boulanger/fournee-invendus",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "logiciel calcul de freinte agroalimentaire",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger/fournee-invendus",
+   "cible": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "ancre": "prix de revient a la piece",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/patissier/fiches-techniques",
+   "cible": "agroalimentaire/patissier",
+   "ancre": "erp patissier",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/patissier/fiches-techniques",
+   "cible": "fonctionnalites/gestion-recettes-multi-sites",
+   "ancre": "gestion des recettes",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/patissier/fiches-techniques",
+   "cible": "agroalimentaire",
+   "ancre": "ERP de l'agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/patissier/fiches-techniques",
+   "cible": "agroalimentaire/guide",
+   "ancre": "comparer les ERP agroalimentaires",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/patissier/fiches-techniques",
+   "cible": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "ancre": "logiciel formulation agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "agroalimentaire/chocolatier",
+   "ancre": "erp chocolatier",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "pilotage de la fabrication",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "agroalimentaire",
+   "ancre": "ERP specialise agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "agroalimentaire/guide",
+   "ancre": "demarche de choix d'un ERP",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "agroalimentaire/chocolatier/tracabilite-feves",
+   "ancre": "tracabilite des feves de cacao",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "gestion de la decoupe en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "logiciel collecte de lait agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/temperage-enrobage",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "logiciel gestion de l'affinage agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "agroalimentaire/chocolatier",
+   "ancre": "chocolatier",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "fonctionnalites/tracabilite-alimentaire",
+   "ancre": "traçabilité des lots",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "agroalimentaire",
+   "ancre": "logiciel de gestion agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "agroalimentaire/guide",
+   "ancre": "etapes du choix d'un ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "agroalimentaire/chocolatier/temperage-enrobage",
+   "ancre": "logiciel gestion du temperage agroalimentaire",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "gestion de tracabilite carcasse",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "ancre": "tracabilite par autoclave",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier/tracabilite-feves",
+   "cible": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "ancre": "tracabilite navire et zone fao",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "agroalimentaire/glacier",
+   "ancre": "erp glacier",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "gestion de la fabrication",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agro",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "agroalimentaire/guide",
+   "ancre": "guide ERP pour l'agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "agroalimentaire/glacier/foisonnement",
+   "ancre": "logiciel calcul du foisonnement agroalimentaire",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "gestion de la decoupe industriel",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "collecte de lait en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/mix-pasteurisation",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "gestion de l'affinage en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "agroalimentaire/glacier",
+   "ancre": "glacier",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "ancre": "rendement de transformation",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "agroalimentaire",
+   "ancre": "ERP filiere agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "agroalimentaire/guide",
+   "ancre": "choix d'un ERP de transformation",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "agroalimentaire/glacier/mix-pasteurisation",
+   "ancre": "logiciel gestion du mix glacier",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "rendement carcasse en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "logiciel rendement fromager agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier/foisonnement",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "calcul de freinte en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "agroalimentaire/torrefacteur",
+   "ancre": "erp torrefacteur",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "GPAO agroalimentaire",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "agroalimentaire",
+   "ancre": "ERP pour industriels de l'agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "agroalimentaire/guide",
+   "ancre": "choisir un ERP metier",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "ancre": "logiciel perte a la torrefaction",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "logiciel gestion de la decoupe en viande",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "collecte de lait industriel",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "gestion de l'affinage industriel",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "agroalimentaire/torrefacteur",
+   "ancre": "torrefacteur",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "ancre": "pilotage du rendement",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire sur mesure",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "agroalimentaire/guide",
+   "ancre": "reussir le choix de son ERP",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "ancre": "logiciel profils de torrefaction",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "rendement carcasse industriel",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "rendement fromager en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "calcul de freinte industriel",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "agroalimentaire/conserverie",
+   "ancre": "erp conserverie",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "fonctionnalites/qualite",
+   "ancre": "contrôle qualité alimentaire",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire en SaaS",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "agroalimentaire/guide",
+   "ancre": "guide du choix d'un ERP alimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "ancre": "gestion de tracabilite par autoclave",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "ancre": "cahier des charges aop",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "ancre": "gestion de la liaison froide",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/baremes-sterilisation",
+   "cible": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "ancre": "agreage et calibrage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "agroalimentaire/conserverie",
+   "ancre": "conserverie",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "fonctionnalites/tracabilite-alimentaire",
+   "ancre": "traçabilité ascendante et descendante",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire pour PME",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "agroalimentaire/guide",
+   "ancre": "preparer le choix de son ERP",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "agroalimentaire/conserverie/baremes-sterilisation",
+   "ancre": "baremes de sterilisation",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "logiciel tracabilite carcasse agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "agroalimentaire/chocolatier/tracabilite-feves",
+   "ancre": "gestion de tracabilite des feves de cacao",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "cible": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "ancre": "gestion de tracabilite navire et zone fao",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "cible": "agroalimentaire/plats-cuisines-industriels",
+   "ancre": "erp plats cuisines industriels",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "cible": "fonctionnalites/gestion-recettes-multi-sites",
+   "ancre": "recettes multi-sites",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire cloud",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "cible": "agroalimentaire/guide",
+   "ancre": "evaluer un ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "cible": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "ancre": "gestion de gestion de la liaison froide",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "cible": "agroalimentaire/patissier/fiches-techniques",
+   "ancre": "logiciel fiches techniques patisserie",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "agroalimentaire/plats-cuisines-industriels",
+   "ancre": "plats cuisines industriels",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "fonctionnalites/qualite",
+   "ancre": "gestion de la qualité",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "agroalimentaire",
+   "ancre": "ERP du secteur agroalimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "agroalimentaire/guide",
+   "ancre": "bien cadrer son projet ERP",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "ancre": "formulation agroalimentaire",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "ancre": "gestion de cahier des charges aop",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "agroalimentaire/conserverie/baremes-sterilisation",
+   "ancre": "gestion de baremes de sterilisation",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "cible": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "ancre": "gestion de agreage et calibrage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "agroalimentaire/produits-de-la-mer",
+   "ancre": "erp produits de la mer",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "ancre": "rendement en production",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "agroalimentaire",
+   "ancre": "ERP pour la transformation alimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "agroalimentaire/guide",
+   "ancre": "questions a poser a un editeur d'ERP",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "ancre": "logiciel tracabilite navire et zone fao agroalimentaire",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "logiciel rendement carcasse en viande",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "rendement fromager industriel",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "logiciel calcul de freinte en boulanger",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "agroalimentaire/produits-de-la-mer",
+   "ancre": "produits de la mer",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "fonctionnalites/tracabilite-alimentaire",
+   "ancre": "traçabilité produit",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "agroalimentaire",
+   "ancre": "ERP des PME agroalimentaires",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "agroalimentaire/guide",
+   "ancre": "grille de comparaison des ERP",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "ancre": "logiciel rendement de filetage",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "tracabilite carcasse en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "agroalimentaire/chocolatier/tracabilite-feves",
+   "ancre": "logiciel tracabilite des feves de cacao agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "cible": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "ancre": "logiciel tracabilite par autoclave agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/poissonnier/achat-maree",
+   "cible": "agroalimentaire/poissonnier",
+   "ancre": "erp poissonnier",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/poissonnier/achat-maree",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "production en atelier",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/poissonnier/achat-maree",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire francais",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/poissonnier/achat-maree",
+   "cible": "agroalimentaire/guide",
+   "ancre": "choisir entre plusieurs ERP agroalimentaires",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/poissonnier/achat-maree",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "gestion de la decoupe par lot",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/poissonnier/achat-maree",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "logiciel collecte de lait en industrie laitiere",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/poissonnier/achat-maree",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "logiciel gestion de l'affinage en fromager",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "agroalimentaire/fruits-et-legumes",
+   "ancre": "erp fruits et legumes",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "fonctionnalites/qualite",
+   "ancre": "plans de contrôle qualité",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire complet",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "agroalimentaire/guide",
+   "ancre": "choix d'ERP en agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "ancre": "logiciel 4eme gamme",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "ancre": "logiciel cahier des charges aop agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "agroalimentaire/conserverie/baremes-sterilisation",
+   "ancre": "logiciel baremes de sterilisation agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "cible": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "ancre": "logiciel gestion de la liaison froide agroalimentaire",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "agroalimentaire/fruits-et-legumes",
+   "ancre": "fruits et legumes",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "suivi de production",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "agroalimentaire",
+   "ancre": "ERP de la filiere alimentaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "agroalimentaire/guide",
+   "ancre": "trancher entre deux ERP",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "ancre": "logiciel agreage et calibrage agroalimentaire",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "suivi du gestion de la decoupe",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "collecte de lait par lot",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "gestion de l'affinage par lot",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "cible": "agroalimentaire/maraicher",
+   "ancre": "erp maraicher",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "cible": "fonctionnalites/tracabilite-alimentaire",
+   "ancre": "gestion de la traçabilité",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire modulaire",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "cible": "agroalimentaire/guide",
+   "ancre": "guide pour choisir un ERP agro",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "tracabilite carcasse industriel",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "cible": "agroalimentaire/chocolatier/tracabilite-feves",
+   "ancre": "tracabilite des feves de cacao en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "cible": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "ancre": "tracabilite par autoclave en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "agroalimentaire/brasseur",
+   "ancre": "erp brasseur",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "ordres de fabrication",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire agile",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "agroalimentaire/guide",
+   "ancre": "selection d'un ERP agroalimentaire",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "agroalimentaire/brasseur/drm-accises",
+   "ancre": "logiciel drm et droits d'accises",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "pilotage du gestion de la decoupe",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "suivi du collecte de lait",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/brassage-cuverie",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "suivi du gestion de l'affinage",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "agroalimentaire/brasseur",
+   "ancre": "brasseur",
+   "raison": "remontee vers la page metier",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "fonctionnalites/qualite",
+   "ancre": "non-conformités",
+   "raison": "remontee vers la fonction generique",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "agroalimentaire",
+   "ancre": "ERP agroalimentaire integre",
+   "raison": "remontee vers la mere de filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "agroalimentaire/guide",
+   "ancre": "notre guide de choix",
+   "raison": "remontee vers le guide de la filiere",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "agroalimentaire/brasseur/brassage-cuverie",
+   "ancre": "logiciel gestion de cuverie",
+   "raison": "lien lateral vers une soeur du meme metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "ancre": "cahier des charges aop en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "agroalimentaire/conserverie/baremes-sterilisation",
+   "ancre": "baremes de sterilisation en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur/drm-accises",
+   "cible": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "ancre": "gestion de la liaison froide en atelier",
+   "raison": "croisement : meme fonction, autre metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "gestion de la decoupe pour viande",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "rendement carcasse par lot",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/viande",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "logiciel tracabilite carcasse en viande",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "pilotage du collecte de lait",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/industrie-laitiere",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "logiciel rendement fromager en industrie laitiere",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "pilotage du gestion de l'affinage",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fromager",
+   "cible": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "ancre": "cahier des charges aop industriel",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "calcul de freinte par lot",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger",
+   "cible": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "ancre": "gestion de prix de revient a la piece",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/boulanger",
+   "cible": "agroalimentaire/boulanger/fournee-invendus",
+   "ancre": "gestion de gestion des fournees",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/patissier",
+   "cible": "agroalimentaire/patissier/fiches-techniques",
+   "ancre": "fiches techniques patisserie",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier",
+   "cible": "agroalimentaire/chocolatier/temperage-enrobage",
+   "ancre": "gestion du temperage en atelier",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/chocolatier",
+   "cible": "agroalimentaire/chocolatier/tracabilite-feves",
+   "ancre": "tracabilite des feves de cacao industriel",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier",
+   "cible": "agroalimentaire/glacier/mix-pasteurisation",
+   "ancre": "gestion du mix glacier",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/glacier",
+   "cible": "agroalimentaire/glacier/foisonnement",
+   "ancre": "calcul du foisonnement en atelier",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur",
+   "cible": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "ancre": "profils de torrefaction",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/torrefacteur",
+   "cible": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "ancre": "perte a la torrefaction",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie",
+   "cible": "agroalimentaire/conserverie/baremes-sterilisation",
+   "ancre": "baremes de sterilisation industriel",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/conserverie",
+   "cible": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "ancre": "tracabilite par autoclave industriel",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels",
+   "cible": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "ancre": "gestion de formulation agroalimentaire",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/plats-cuisines-industriels",
+   "cible": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "ancre": "gestion de la liaison froide industriel",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer",
+   "cible": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "ancre": "rendement de filetage",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/produits-de-la-mer",
+   "cible": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "ancre": "tracabilite navire et zone fao en atelier",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/poissonnier",
+   "cible": "agroalimentaire/poissonnier/achat-maree",
+   "ancre": "logiciel achat a la maree",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes",
+   "cible": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "ancre": "agreage et calibrage en atelier",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/fruits-et-legumes",
+   "cible": "agroalimentaire/fruits-et-legumes/quatrieme-gamme",
+   "ancre": "4eme gamme",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/maraicher",
+   "cible": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "ancre": "logiciel tracabilite parcellaire",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur",
+   "cible": "agroalimentaire/brasseur/brassage-cuverie",
+   "ancre": "gestion de cuverie",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "agroalimentaire/brasseur",
+   "cible": "agroalimentaire/brasseur/drm-accises",
+   "ancre": "drm et droits d'accises",
+   "raison": "descente vers la sous-fonction metier",
+   "emplacement": "corps, contigu"
+  },
+  {
+   "source": "fonctionnalites/cout-de-revient",
+   "cible": "fonctionnalites",
+   "ancre": "fonctionnalites de l'ERP agroalimentaire",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/cout-de-revient",
+   "cible": "fonctionnalites/guide",
+   "ancre": "choisir les fonctionnalites de son ERP",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "fonctionnalites",
+   "ancre": "les modules de l'ERP",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "fonctionnalites/guide",
+   "ancre": "quelles fonctionnalites pour un ERP agroalimentaire",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/conditionnement-pesage",
+   "cible": "fonctionnalites",
+   "ancre": "toutes les fonctionnalites",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/conditionnement-pesage",
+   "cible": "fonctionnalites/guide",
+   "ancre": "guide des fonctionnalites ERP",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/planification-production-erp",
+   "cible": "fonctionnalites",
+   "ancre": "le perimetre fonctionnel",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/planification-production-erp",
+   "cible": "fonctionnalites/guide",
+   "ancre": "fonctionnalites indispensables d'un ERP agroalimentaire",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/tracabilite-alimentaire",
+   "cible": "fonctionnalites",
+   "ancre": "les modules ERP agroalimentaire",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/tracabilite-alimentaire",
+   "cible": "fonctionnalites/guide",
+   "ancre": "quelles fonctions ERP retenir",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/gestion-recettes-multi-sites",
+   "cible": "fonctionnalites",
+   "ancre": "fonctionnalites ERP",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/gestion-recettes-multi-sites",
+   "cible": "fonctionnalites/guide",
+   "ancre": "cadrer les fonctionnalites de son ERP",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/qualite",
+   "cible": "fonctionnalites",
+   "ancre": "nos fonctionnalites agroalimentaires",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/qualite",
+   "cible": "fonctionnalites/guide",
+   "ancre": "modules ERP agroalimentaire a retenir",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "fonctionnalites",
+   "ancre": "le detail des modules",
+   "raison": "remontee vers la mere des fonctionnalites",
+   "emplacement": "premier tiers, contigu"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "fonctionnalites/guide",
+   "ancre": "prioriser les fonctionnalites de son ERP",
+   "raison": "remontee vers le guide des fonctionnalites",
+   "emplacement": "dernier tiers"
+  },
+  {
+   "source": "fonctionnalites/conditionnement-pesage",
+   "cible": "agroalimentaire/fruits-et-legumes",
+   "ancre": "gestion de fruits et legumes",
+   "raison": "traversee : metier qui conditionne",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/conditionnement-pesage",
+   "cible": "agroalimentaire/plats-cuisines-industriels",
+   "ancre": "gestion de plats cuisines industriels",
+   "raison": "traversee : metier qui conditionne",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/conditionnement-pesage",
+   "cible": "agroalimentaire/viande",
+   "ancre": "erp viande agroalimentaire",
+   "raison": "traversee : metier qui conditionne",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "agroalimentaire/viande/decoupe-piecage",
+   "ancre": "logiciel gestion de la decoupe pour PME",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "agroalimentaire/industrie-laitiere/collecte-litrage",
+   "ancre": "collecte de lait pour industrie laitiere",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "agroalimentaire/fromager/affinage",
+   "ancre": "gestion de l'affinage pour fromager",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "agroalimentaire/chocolatier/temperage-enrobage",
+   "ancre": "gestion du temperage industriel",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "agroalimentaire/glacier/mix-pasteurisation",
+   "ancre": "gestion de gestion du mix glacier",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/fabrication",
+   "cible": "agroalimentaire/torrefacteur/profils-torrefaction",
+   "ancre": "gestion de profils de torrefaction",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "agroalimentaire/viande/rendement-carcasse",
+   "ancre": "suivi du rendement carcasse",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "agroalimentaire/industrie-laitiere/rendement-fromager",
+   "ancre": "rendement fromager par lot",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "agroalimentaire/boulanger/freinte-perte-four",
+   "ancre": "suivi du calcul de freinte",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "agroalimentaire/glacier/foisonnement",
+   "ancre": "calcul du foisonnement industriel",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "agroalimentaire/torrefacteur/perte-torrefaction",
+   "ancre": "gestion de perte a la torrefaction",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "cible": "agroalimentaire/produits-de-la-mer/rendement-filet",
+   "ancre": "gestion de rendement de filetage",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/tracabilite-alimentaire",
+   "cible": "agroalimentaire/viande/tracabilite-carcasse",
+   "ancre": "tracabilite carcasse par lot",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/tracabilite-alimentaire",
+   "cible": "agroalimentaire/chocolatier/tracabilite-feves",
+   "ancre": "logiciel tracabilite des feves de cacao en chocolatier",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/tracabilite-alimentaire",
+   "cible": "agroalimentaire/conserverie/tracabilite-autoclave",
+   "ancre": "logiciel tracabilite par autoclave en conserverie",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/tracabilite-alimentaire",
+   "cible": "agroalimentaire/produits-de-la-mer/tracabilite-navire",
+   "ancre": "tracabilite navire et zone fao industriel",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/tracabilite-alimentaire",
+   "cible": "agroalimentaire/maraicher/tracabilite-parcelle",
+   "ancre": "tracabilite parcellaire",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/qualite",
+   "cible": "agroalimentaire/fromager/cahier-des-charges-aop",
+   "ancre": "logiciel cahier des charges aop en fromager",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/qualite",
+   "cible": "agroalimentaire/conserverie/baremes-sterilisation",
+   "ancre": "logiciel baremes de sterilisation en conserverie",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/qualite",
+   "cible": "agroalimentaire/plats-cuisines-industriels/liaison-froide-dlc",
+   "ancre": "logiciel gestion de la liaison froide en plats cuisines industriels",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/qualite",
+   "cible": "agroalimentaire/fruits-et-legumes/agreage-calibrage",
+   "ancre": "agreage et calibrage industriel",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/qualite",
+   "cible": "agroalimentaire/brasseur/drm-accises",
+   "ancre": "gestion de drm et droits d'accises",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/cout-de-revient",
+   "cible": "agroalimentaire/boulanger/prix-de-revient-piece",
+   "ancre": "logiciel prix de revient a la piece agroalimentaire",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/planification-production-erp",
+   "cible": "agroalimentaire/boulanger/fournee-invendus",
+   "ancre": "logiciel gestion des fournees agroalimentaire",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-recettes-multi-sites",
+   "cible": "agroalimentaire/patissier/fiches-techniques",
+   "ancre": "gestion de fiches techniques patisserie",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "fonctionnalites/gestion-recettes-multi-sites",
+   "cible": "agroalimentaire/plats-cuisines-industriels/formulation",
+   "ancre": "logiciel formulation agroalimentaire agroalimentaire",
+   "raison": "descente : declinaison metier de la fonction",
+   "emplacement": "section par metier"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/viande",
+   "ancre": "viande en atelier",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/industrie-laitiere",
+   "ancre": "gestion de industrie laitiere",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/fromager",
+   "ancre": "gestion de fromager",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/boulanger",
+   "ancre": "erp boulanger agroalimentaire",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/patissier",
+   "ancre": "patissier",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/chocolatier",
+   "ancre": "gestion de chocolatier",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/glacier",
+   "ancre": "gestion de glacier",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/torrefacteur",
+   "ancre": "gestion de torrefacteur",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/conserverie",
+   "ancre": "gestion de conserverie",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/plats-cuisines-industriels",
+   "ancre": "erp plats cuisines industriels agroalimentaire",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/produits-de-la-mer",
+   "ancre": "gestion de produits de la mer",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/poissonnier",
+   "ancre": "poissonnier",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/fruits-et-legumes",
+   "ancre": "erp fruits et legumes agroalimentaire",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/maraicher",
+   "ancre": "maraicher",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "agroalimentaire/guide",
+   "cible": "agroalimentaire/brasseur",
+   "ancre": "gestion de brasseur",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/cout-de-revient",
+   "ancre": "prix de revient industriel",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/fabrication",
+   "ancre": "gestion des ateliers",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/conditionnement-pesage",
+   "ancre": "conditionnement et pesage",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/planification-production-erp",
+   "ancre": "ordonnancement de production",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/tracabilite-alimentaire",
+   "ancre": "traçabilité par lot",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/gestion-recettes-multi-sites",
+   "ancre": "nomenclatures de production",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/qualite",
+   "ancre": "qualité en production",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  },
+  {
+   "source": "fonctionnalites/guide",
+   "cible": "fonctionnalites/gestion-rendement-matiere-logiciel",
+   "ancre": "analyse du rendement",
+   "raison": "guide intermediaire : une section par page",
+   "emplacement": "une section par cible"
+  }
+ ]
+}
